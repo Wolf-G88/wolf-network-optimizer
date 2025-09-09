@@ -1,0 +1,66 @@
+# Wolf's Network Optimizer - Git Ignore File
+
+# Log files
+*.log
+wolf_optimizer.log
+network_optimization.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Backup files
+*.bak
+*.backup
+network_settings_backup*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# PowerShell temporary files
+*.ps1tmp
+
+# Test results
+test_results/
+performance_tests/
+speed_test_results/
+
+# User configuration files (but keep examples)
+user_config.ini
+user_settings.json
+personal_settings/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+*.exe
+*.msi
+
+# Package files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+
+# Local environment files
+.env
+.env.local
+local_config.ps1
+local_config.sh
